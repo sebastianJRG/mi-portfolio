@@ -8,12 +8,12 @@ export const profile = {
     shortName: "Sebastián Rodrigo",
     role: "Desarrollador Backend Trainee/Jr. & Datos",
     tagline: "Del diagrama al contenedor: diseño, programo y despliego.",
-    photoUrl: `${import.meta.env.BASE_URL}sebastian-godoy.jpg`,
+    photoUrl: `${import.meta.env.BASE_URL}sebastian-rodrigo.jpg`,
     email: "seba.iron28@gmail.com",
     linkedin: "https://www.linkedin.com/in/sebastian-rodrigo-godoy",
     github: "https://github.com/sebastianJRG",
-    cvUrl: `${import.meta.env.BASE_URL}cv-sebastian-godoy.pdf`,
-    cvFileName: "CV - Sebastián Godoy.pdf",
+    cvUrl: `${import.meta.env.BASE_URL}cv-sebastian-rodrigo.pdf`,
+    cvFileName: "CV - Sebastian Rodrigo.pdf",
 } as const;
 
 export const summary = {
